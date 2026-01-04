@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "通訳",
+  "description": "",
+  "prompt": ""
+}
